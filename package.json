@@ -1,0 +1,30 @@
+{
+  "name": "skillpath",
+  "version": "1.0.0",
+  "description": "Skillpath Courses Framer React component with real-time currency detection, responsive layout, search & filter, and smooth animations",
+  "main": "SkillpathCourses.tsx",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "framer",
+    "framer-motion",
+    "react",
+    "typescript",
+    "courses",
+    "skillpath"
+  ],
+  "author": "abhinash1108",
+  "license": "MIT",
+  "dependencies": {
+    "framer": "^2.4.1",
+    "framer-motion": "^11.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.3"
+  }
+}
